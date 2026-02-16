@@ -1,0 +1,11 @@
+{
+  "LED-page": {
+    "primary": 1,
+    "name": "หน้าแสดงผลบนป้าย LED จำนวนรถที่จอดอยู่ในแต่ละชั้นของอาคารจอดรถ",
+    "LED-page/หน้าแสดงรายการข้อมูลจำนวนรถที่จอดอยู่ในตึก.png": {
+      "primary": 1,
+      "th": "หน้าแสดงรายการข้อมูลจำนวนรถที่จอดอยู่ในตึก",
+      "en": "Page showing the number of cars parked in each floor of the building"
+    }
+  }
+}
